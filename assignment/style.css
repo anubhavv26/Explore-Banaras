@@ -32,9 +32,7 @@ background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url("https://commons.w
 .culture>img{width:100%;max-width:850px;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-top:30px}
 footer{background:#26150f;color:#fff;text-align:center;padding:35px 15px;line-height:2}
 footer h2{color:#ffbd59}
-/* Tablet */
 @media (max-width:1024px){.cards,.grid{grid-template-columns:repeat(2,1fr)}}
-/* Phone */
 @media (max-width:600px){
 header{position:static;padding:14px 4%}
 .navbar{justify-content:center}
