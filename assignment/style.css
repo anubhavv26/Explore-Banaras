@@ -1,0 +1,44 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#fffaf2;color:#333;line-height:1.6}
+header{background:#26150f;padding:18px 6%;position:sticky;top:0;z-index:10}
+.navbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{color:#ffbd59;font-size:28px;letter-spacing:2px}
+.navbar ul{display:flex;list-style:none;flex-wrap:wrap;gap:28px}
+.navbar a{color:#fff;text-decoration:none}
+.navbar a:hover{color:#ffbd59}
+section{scroll-margin-top:80px}
+.hero{min-height:85vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:20px;
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Scindia%20Ghat%20in%20morning%2C%20Varanasi%2C%20Uttar%20Pradesh%2C%20India%20%282012%29.jpg?width=1600") center/cover,#26150f}
+.hero h1{font-size:clamp(34px,7vw,65px);line-height:1.2;margin-bottom:15px}
+.hero p{font-size:clamp(17px,3vw,23px);margin-bottom:30px}
+.btn{display:inline-block;background:#e88b32;color:#fff;padding:14px 30px;text-decoration:none;border-radius:5px;transition:.3s}
+.btn:hover{background:#b95c18}
+.section{padding:70px 8%;text-align:center}
+.section h2{font-size:clamp(27px,4vw,35px);color:#9d481c;margin-bottom:30px}
+.about p{max-width:900px;margin:15px auto;font-size:18px;line-height:1.8}
+.places,.culture{background:#f6ead9}
+.cards,.grid{display:grid;gap:24px;max-width:1200px;margin:auto}
+.cards{grid-template-columns:repeat(3,1fr)}
+.grid{grid-template-columns:repeat(4,1fr)}
+.card,.grid div{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 5px 18px rgba(0,0,0,.1);transition:.3s}
+.card:hover,.grid div:hover{transform:translateY(-6px)}
+.card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#d9c3a5}
+.card h3{color:#a64b1c;margin:18px 10px 8px}
+.card p{padding:0 20px 24px}
+.grid div{padding:26px 18px}
+#food .grid div{background:#fff0d8}
+.grid h3{color:#a64b1c;margin-bottom:10px;font-size:19px}
+.culture>img{width:100%;max-width:850px;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-top:30px}
+footer{background:#26150f;color:#fff;text-align:center;padding:35px 15px;line-height:2}
+footer h2{color:#ffbd59}
+/* Tablet */
+@media (max-width:1024px){.cards,.grid{grid-template-columns:repeat(2,1fr)}}
+/* Phone */
+@media (max-width:600px){
+header{position:static;padding:14px 4%}
+.navbar{justify-content:center}
+.navbar ul{justify-content:center;gap:14px;font-size:15px}
+.cards,.grid{grid-template-columns:1fr}
+.section{padding:48px 6%}
+}
